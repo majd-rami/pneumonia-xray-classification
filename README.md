@@ -36,5 +36,3 @@ instead of relying only on pixel brightness.
 ## Tech Stack
 Python, scikit-learn, TensorFlow/Keras, OpenCV, NumPy, Matplotlib, Seaborn
 
-## Team
-Majd Ammari, Waseem Saadeh
